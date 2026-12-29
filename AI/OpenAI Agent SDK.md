@@ -1,0 +1,1 @@
+[OpenAI Agents SDK](https://github.com/openai/openai-agents-python)を使用すると、抽象化を最小限に抑えた軽量で使いやすいパッケージで、エージェント型 AI アプリを構築できます。詳細は[OpenAI Agents SDK](https://openai.github.io/openai-agents-python/ja/)参照。
