@@ -1,0 +1,23 @@
+Dartの引数につく ? は、その引数が null を許容する（Null許容型である）ことを表します。
+
+主な役割と使い方
+
+• null を渡せるようになる：String? name のように書くと、文字列だけでなく null も引数として渡せます。
+• 省略可能な引数でよく使われる：初期値（デフォルト値）がないオプション引数や名前付き引数は、渡されないときに null になるため ? をつける必要があります。
+dart
+// 省略された場合、age は null になる
+void greet(String name, {int? age}) {
+  print('$name: $age');
+}
+
+void main() {
+  greet('Taro');           // Taro: null
+  greet('Taro', age: 20);  // Taro: 20
+}
+
+? がない場合との違い
+
+• String name（? なし）：null 不可。必ず String の値を渡す必要があります。
+• String? name（? あり）：String だけでなく null も渡せます。
+より詳しい引数の書き方やパターンについては、[【Flutter/Dart】メソッドの引数の書き方まとめ](https://www.kamo-it.org/blog/dart-method-argument/) や [【Flutter/Dart】メソッドの引数まとめ](https://zenn.dev/harpseal/articles/93ac920579f8c9) も参考になります。
+
