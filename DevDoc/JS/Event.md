@@ -1,0 +1,2 @@
+- window.onunload
+  非推奨。[Document: visibilitychange イベント - Web API | MDN](https://developer.mozilla.org/ja/docs/Web/API/Document/visibilitychange_event),  [Window: pagehide イベント - Web API | MDN](https://developer.mozilla.org/ja/docs/Web/API/Window/pagehide_event)を使う。

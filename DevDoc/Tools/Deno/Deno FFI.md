@@ -1,0 +1,5 @@
+- [Deno を始める - 第4回 (OS 機能と FFI の利用) | 豆蔵デベロッパーサイト](https://developer.mamezou-tech.com/deno/getting-started/04-using-os-and-ffi/)
+- [Deno から Rust を FFI で実行する](https://zenn.dev/naughie/articles/cedeae2346fa83)
+- [DenoのForeign function interface(FFI)でMySQLに接続する - 虎の穴ラボ技術ブログ](https://toranoana-lab.hatenablog.com/entry/2021/12/04/120000)
+- [【Deno】FFI を利用して C 言語の printf を呼び出す](https://zenn.dev/masakielastic/articles/bfe1fd18f84b1f)
+- [ffi@0.4.0 | Deno](https://deno.land/x/ffi@0.4.0)

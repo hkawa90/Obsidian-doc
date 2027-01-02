@@ -1,0 +1,8 @@
+- [印刷用CSSについて - シナプス技術者ブログ](https://tech.synapse.jp/entry/2024/06/14/100000)
+- [CSSで印刷用のスタイルを設定する方法【コピペでOK！】 | mittaniblog](https://mittaniblog.com/css-print/)
+- [A4サイズ1ページに収まる印刷用のCSSを書く #CSS - Qiita](https://qiita.com/e-sato/items/68470a4203f6abfaa801)
+- [CSS で印刷用のスタイルを設定できる](https://zenn.dev/azukiazusa/articles/d8459f81d52d59)
+- [印刷用の WEB ページを作成する #JavaScript - Qiita](https://qiita.com/kerupani129/items/e7f0d8800ec886f81029)
+- [CSS Printing](https://www.tutorialspoint.com/css/css_printing.htm)
+- [How to Create Printer-friendly Pages with CSS — SitePoint](https://www.sitepoint.com/css-printer-friendly-pages/)
+- 

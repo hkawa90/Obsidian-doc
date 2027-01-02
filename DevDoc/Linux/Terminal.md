@@ -1,0 +1,3 @@
+- [Entirely Detach a Process From Terminal | Baeldung on Linux](https://www.baeldung.com/linux/detach-process-from-terminal)
+- [コンソールから切れたプロセスを標準出力につなげなおす - 絶品ゆどうふのタレ](https://yudoufu.hatenablog.jp/entry/2014/02/06/001440)
+- [プロセスを生かしたまま出力先を変更 #Linux - Qiita](https://qiita.com/maueki/items/ad5faa35146865fda382)

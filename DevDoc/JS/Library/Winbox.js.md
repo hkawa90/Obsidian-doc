@@ -1,0 +1,4 @@
+- 特定のクラス名付与で動作の制御を行う
+	- `no-move`など([Use Control Classes](https://github.com/nextapps-de/winbox#use-control-classes))
+- 各種[callback](https://github.com/nextapps-de/winbox#callbacks)を備えて、拡張性が高い
+- %(パーセント)でWindow大きさを指定できる。

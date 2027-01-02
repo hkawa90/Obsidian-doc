@@ -1,0 +1,1 @@
+- [6 Common SVG Fails (and How To Fix Them) | CSS-Tricks](https://css-tricks.com/6-common-svg-fails-and-how-to-fix-them/)

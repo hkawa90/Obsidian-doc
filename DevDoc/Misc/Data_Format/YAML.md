@@ -1,0 +1,2 @@
+- [コンテナー グループの YAML リファレンス - Azure Container Instances | Microsoft Learn](https://learn.microsoft.com/ja-jp/azure/container-instances/container-instances-reference-yaml)
+- [YAMLで複数行テキストを書きたい時のあれこれ #Heredoc - Qiita](https://qiita.com/jerrywdlee/items/d5d31c10617ec7342d56)
