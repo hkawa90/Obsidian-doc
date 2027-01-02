@@ -1,0 +1,1 @@
+- [[Ubuntu]devilspie2でウインドウサイズと位置を調整 #ubuntu18.04 - Qiita](https://qiita.com/s-katsumata/items/318b4c58a9e32593553b)

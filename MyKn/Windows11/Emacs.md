@@ -1,0 +1,1 @@
+  [GNU Emacs download - GNU Project](https://www.gnu.org/software/emacs/download.html) : nearby GNU mirrorを選んでWindows directory を選択して最新版を選ぶ。

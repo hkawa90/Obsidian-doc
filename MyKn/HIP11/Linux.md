@@ -1,0 +1,2 @@
+- [Android で Linux を使う！root 化なしで Android 端末に Ubuntu をインストールしてみた！ – PC-FREEDOM](https://pc-freedom.net/today_pc_story/using-linux-on-an-android-device-with-andronix/)
+- 

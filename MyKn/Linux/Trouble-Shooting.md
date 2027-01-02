@@ -1,0 +1,1 @@
+- [grub.cfgが破損してOSが起動しなくなった場合の対応方法① #初心者 - Qiita](https://qiita.com/daisuke0115/items/dd15552a3e34decbee89)

@@ -1,0 +1,3 @@
+- [9 Best Remote Desktop Tools for Linux](https://itsfoss.com/remote-desktop-tools/)
+- [Linuxでリモートデスクトップ接続（RDPとVNC）を行う完全ガイド | IT trip](https://ittrip.xyz/soft/linux/linux-remote-desktop-connection-guide)
+- 

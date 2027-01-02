@@ -1,0 +1,1 @@
+- [【14個掲載】機械学習に使える日本語データセットまとめ - AIデータセット・機械学習データ作成なら｜トランシンク株式会社](https://transynk.co.jp/blog/japanese-language-text-datasets/)

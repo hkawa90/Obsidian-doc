@@ -1,0 +1,3 @@
+- [DOMPurifyを使って、kintoneで安全にDOMをエスケープしよう！ - cybozu developer network](https://cybozu.dev/ja/kintone/tips/development/customize/columns/use-dompurify-escape-dom-safely-kintone/)
+- [DOMPurify vs sanitize-html 比較してみた。XSS対策にどっちを選べば良いのか](https://push.co.jp/articles/dompurify-sanitaize-html-xss)
+- 

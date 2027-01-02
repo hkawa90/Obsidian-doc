@@ -1,0 +1,2 @@
+- [ubuntuで英字キーボードを使用したときの日本語入力設定(おまけ vimでの自動IMEオフ) - Kotaro7750's diary](https://kotaro7750.hatenablog.com/entry/eng_key_ubuntu)
+- 

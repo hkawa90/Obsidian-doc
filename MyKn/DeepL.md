@@ -1,0 +1,2 @@
+- [lorniu/go-translate: Translator on Emacs. Supports multiple engines such as Google, Bing, deepL, ChatGPT, StarDict, Youdao and so on.](https://github.com/lorniu/go-translate)
+- 

@@ -1,0 +1,3 @@
+- [Deno FFI で文字列の配列を外部関数に渡す方法（execvp(3) の呼び出しを例に） #Deno - Qiita](https://qiita.com/uasi/items/67c0e9e3a3bbe1a82164)
+- [Deno から Rust を FFI で実行する](https://zenn.dev/naughie/articles/cedeae2346fa83)
+- [Turbocall: the Just-in-time compiler for Deno FFI](https://littledivy.com/turbocall.html)

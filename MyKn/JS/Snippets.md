@@ -1,0 +1,2 @@
+- [JavaScript Snippets Collection](https://code.pieces.app/collections/javascript)
+- [JS DOM Manipulation Best Practices – with Examples](https://www.freecodecamp.org/news/dom-manipulation-best-practices/)

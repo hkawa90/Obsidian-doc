@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "b796704e22937db9",
+    "type": "split",
+    "children": [
+      {
+        "id": "1de35266206d7c86",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bbc4adef02d32f6e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MyProject/Calendar/Google カレンダ 情報取得.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Google カレンダ 情報取得"
+            }
+          },
+          {
+            "id": "dd14e61f49b88e89",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Obsidian/frontmatter 2.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "frontmatter 2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f4bc70c7031840c2",
+    "type": "split",
+    "children": [
+      {
+        "id": "ba7fd00674cadcfd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0158c3c266273036",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "ファイルエクスプローラ"
+            }
+          },
+          {
+            "id": "f71785d6898c3060",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "検索"
+            }
+          },
+          {
+            "id": "5a7eb52226889bfd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "ブックマーク"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "44c475ad32db0467",
+    "type": "split",
+    "children": [
+      {
+        "id": "bad31112658514ee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3248bce301f06030",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "MyProject/JobController/Introduction.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Introductionへのバックリンク"
+            }
+          },
+          {
+            "id": "a2f24165dbb7fdde",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "MyProject/JobController/Introduction.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Introductionからのアウトゴーイングリンク"
+            }
+          },
+          {
+            "id": "c714b0c51cd7058e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "タグ"
+            }
+          },
+          {
+            "id": "207bd8d4a7ccf218",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "MyProject/JobController/Introduction.md"
+              },
+              "icon": "lucide-list",
+              "title": "Introductionのアウトライン"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新規ベースを作成": false,
+      "switcher:クイックスイッチャーを開く": false,
+      "graph:グラフビューを開く": false,
+      "canvas:新規キャンバスを作成": false,
+      "daily-notes:今日のデイリーノートを開く": false,
+      "templates:テンプレートを挿入": false,
+      "command-palette:コマンドパレットを開く": false
+    }
+  },
+  "active": "bbc4adef02d32f6e",
+  "lastOpenFiles": [
+    "MyProject/JobController/Introduction.md",
+    "MyProject/Calendar/Google カレンダ 情報取得.md",
+    "MyProject/Calendar",
+    "Obsidian/Frontmatter.md",
+    "Obsidian/Markdown syntax.md",
+    "Obsidian/frontmatter 2.md",
+    "MyProject/開発環境構築.md",
+    "MyProject/JobController",
+    "MyProject/MyTerm/Orginal",
+    "MyProject/MyTerm/Xterm.js version",
+    "MyProject/MyTerm",
+    "MyProject",
+    "markdown/拡張.md",
+    "markdown/Basic.md",
+    "Obsidian",
+    "拡張Markdown",
+    "Pasted image 20241001222929.png",
+    "Welcome.md",
+    "markdown"
+  ]
+}
