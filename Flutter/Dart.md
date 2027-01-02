@@ -23,3 +23,7 @@ C / 共有ライブラリ dart:ffi / ffigen WindowsのDLL、Linuxの .so、macOS
 JavaScript / ブラウザ dart:js_interop / package:web Web API、既存JSライブラリの利用（Wasm対応の現行ルート）
 Java / Kotlin JNI系 / jnigen Android SDKやJVM系ライブラリのバインディング連携
 Objective-C / Swift ffigen（Obj-C連携）等 Apple系フレームワーク連携（FlutterのUI/アプリ境界ではPlatform ChannelsやPigeonも定番）
+
+### 参考
+- [Dartプログラミング言語](https://dart.dev/)
+- [Dart cheatsheet](https://dart.dev/resources/dart-cheatsheet)

@@ -59,12 +59,12 @@
             }
           },
           {
-            "id": "bc676017b4b0b85e",
+            "id": "f1d157d07f49fcdb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Ollama.md",
+                "file": "Gemini Notebook.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -72,16 +72,16 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ollama"
+              "title": "Gemini Notebook"
             }
           },
           {
-            "id": "837c1b70544c95ad",
+            "id": "218966e5840ab1dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "AIモデル.md",
+                "file": "OpenHands.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -89,7 +89,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AIモデル"
+              "title": "OpenHands"
             }
           }
         ],
@@ -260,11 +260,18 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "837c1b70544c95ad",
+  "active": "218966e5840ab1dc",
   "lastOpenFiles": [
-    "Ollama.md",
-    "AIモデル.md",
+    "AIエージェント.md",
+    "OpenHands.md",
+    "Gemini Notebook.md",
     "OpenAI Agent SDK.md",
+    "Github Copilot.md",
+    "Pasted image 20261230085551.png",
+    "AIモデル.md",
+    "Pasted image 20261230083549.png",
+    "Pasted image 20261230083536.png",
+    "Ollama.md",
     "VLM.md",
     "LLM.md"
   ]

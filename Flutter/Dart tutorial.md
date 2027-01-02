@@ -141,7 +141,7 @@ void main(List<String> arguments) {
 }
 ```
 
-> [!note] List
+> [!note] 
 > 0 始まりのインデックスで要素を管理する順序付きコレクション（他言語の配列に相当）で、Iterable を実装しています。
 > ```
 > // リテラル（通常は型推論で List<String> になる）
@@ -157,6 +157,7 @@ void main(List<String> arguments) {
 > // 生成関数（growable はデフォルト true）
 > final squares = List.generate(4, (i) => i * i); // [0, 1, 4, 9]
 > ```
+> - [List class - dart:core library - Dart API](https://api.dart.dev/dart-core/List-class.html)
 
 > [!note] try
 > 例外が発生しそうなコードを囲み、on・catch・finally と組み合わせて安全にエラー処理を行うための構文
@@ -177,6 +178,9 @@ void main(List<String> arguments) {
 >   print('処理終了');
 > }
 > ```
+> - ある例外をcatchして、それをまたthrowしたい場合は、rethrowが使えます。
+> - [StackTrace class - dart:core library - Dart API](https://api.dart.dev/dart-core/StackTrace-class.html)
+> - [Dartのfinallyとtry-catchの使い方｜例外処理（on・catch・rethrow）とFutureのwhenComplete | テックジム](https://techgym.jp/column/dart-error-handling/)
 
 > [!note] print
 > 引数に渡したオブジェクトを文字列に変換してコンソールや標準出力に表示
@@ -193,6 +197,34 @@ void main(List<String> arguments) {
 >   print('合計: ${count + 2}'); // 式の埋め込み
 > }
 > ```
+
+>[!Exceptions]
+> いわゆる例外と言われるもので、実行時に起こりうる想定外の状況（通信失敗や不正な入力フォーマットなど）を表します。呼び出し側でハンドリングして復旧できるケースが中心です。
+> [【Dart】Exception（例外）とError（間違い）の使い方](https://zenn.dev/iwaku/articles/2020-12-19-iwaku)
+> -   [FormatException](https://api.dart.dev/stable/2.10.4/dart-core/FormatException-class.html)
+> -   [IOException](https://api.dart.dev/stable/2.10.4/dart-io/IOException-class.html)
+> -   [IsolateSpawnException](https://api.dart.dev/stable/2.10.4/dart-isolate/IsolateSpawnException-class.html)
+> -   [TimeoutException](https://api.dart.dev/stable/2.10.4/dart-async/TimeoutException-class.html)
+> ```dart
+> throw FormatException("引数が渡されていません。");
+> throw '例外が発生しました';
+> ```
+
+>[!Error]
+>- [ArgumentError](https://api.dart.dev/dart-core/ArgumentError-class.html)
+>- [AssertionError](https://api.dart.dev/dart-core/AssertionError-class.html)
+>- [ConcurrentModificationError](https://api.dart.dev/dart-core/ConcurrentModificationError-class.html)
+>- [Error](https://api.dart.dev/dart-core/Error-class.html)
+>- [IndexError](https://api.dart.dev/dart-core/IndexError-class.html)
+>- [NoSuchMethodError](https://api.dart.dev/dart-core/NoSuchMethodError-class.html)
+>- [OutOfMemoryError](https://api.dart.dev/dart-core/OutOfMemoryError-class.html)
+>- [ParallelWaitError](https://api.dart.dev/dart-async/ParallelWaitError-class.html)<V, E>
+>- [RangeError](https://api.dart.dev/dart-core/RangeError-class.html)
+>- [StackOverflowError](https://api.dart.dev/dart-core/StackOverflowError-class.html)
+>- [StateError](https://api.dart.dev/dart-core/StateError-class.html)
+>- [TypeError](https://api.dart.dev/dart-core/TypeError-class.html)
+>- [UnimplementedError](https://api.dart.dev/dart-core/UnimplementedError-class.html)
+>- [UnsupportedError](https://api.dart.dev/dart-core/UnsupportedError-class.html)
 
 ## 参考文献
 
